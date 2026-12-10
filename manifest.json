@@ -1,6 +1,6 @@
 {
   "contract": 1,
-  "generated": "2026-12-10T11:26:00Z",
+  "generated": "2026-12-10T11:39:45Z",
   "posts": [
     {
       "slug": "primeros-lotes-en-revision",
@@ -1145,19 +1145,19 @@
       "translations": {
         "es": {
           "title": "Integrar la catalogación con IA a tu catálogo (ILS)",
-          "description": "Cómo llegan los registros de Collect al catálogo o ILS (lote de carga, SFTP, carpeta) y qué no hace esa integración: Collect no mantiene una copia sincronizada de cada ficha. En ISAD-G jerárquico el catálogo envía a Collect el árbol y las fechas para el bubble-up.",
+          "description": "Cómo llegan los registros de Collect al catálogo o ILS (lote de carga, SFTP, carpeta) y qué no hace esa integración: Collect no mantiene una copia sincronizada de cada ficha. En ISAD-G jerárquico, los lotes llevan también los niveles del cuadro y el vínculo de cada documento con su nivel.",
           "cover": "assets/del-registro-al-catalogo-es-cover-66f77f59.svg",
           "html": "posts/del-registro-al-catalogo.es.html"
         },
         "en": {
           "title": "Integrating AI cataloging with your catalog (ILS)",
-          "description": "How Collect records reach a catalog or ILS (load batch, SFTP, folder) and what that integration does not do: Collect does not keep a synchronized copy of every record. On hierarchical ISAD-G the catalog sends Collect the tree and the dates for bubble-up.",
+          "description": "How Collect records reach a catalog or ILS (load batch, SFTP, folder) and what that integration does not do: Collect does not keep a synchronized copy of every record. With hierarchical ISAD-G, the batches also carry the levels of the classification scheme and the link between each document and its level.",
           "cover": "assets/del-registro-al-catalogo-en-cover-66f77f59.svg",
           "html": "posts/del-registro-al-catalogo.en.html"
         },
         "pt": {
           "title": "Integrar a catalogação com IA no seu catálogo (ILS)",
-          "description": "Como os registos do Collect chegam ao catálogo ou ILS (lote de carga, SFTP, pasta) e o que essa integração não faz: o Collect não mantém uma cópia sincronizada de cada ficha. No ISAD-G hierárquico o catálogo envia ao Collect a árvore e as datas para o bubble-up.",
+          "description": "Como os registos do Collect chegam ao catálogo ou ILS (lote de carga, SFTP, pasta) e o que essa integração não faz: o Collect não mantém uma cópia sincronizada de cada ficha. No ISAD-G hierárquico, os lotes levam também os níveis do quadro e a ligação de cada documento ao seu nível.",
           "cover": "assets/del-registro-al-catalogo-pt-cover-66f77f59.svg",
           "html": "posts/del-registro-al-catalogo.pt.html"
         }
