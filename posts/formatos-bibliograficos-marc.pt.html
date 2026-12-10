@@ -22,6 +22,8 @@ imediato num registo bem formado) e os campos de tipo de conteúdo, de meio e de
 suporte. Essa pontuação não a decide o modelo: aplicam-na regras, depois de o modelo propor o conteúdo. Uma regra fixa
 cumpre-se melhor com uma regra, não a pedindo a um modelo que pode acertá-la
 quase sempre mas não sempre.</p>
+<h2>A cota LC, como se escreve na lombada</h2>
+<p>Quando a biblioteca classifica com o sistema da Library of Congress, o registo MARC21 leva a cota no campo 050, e o Collect pode entregá-la como se escreve na etiqueta da lombada: a classe separada do número, o Cutter de forma com o seu ponto, o Cutter do autor e o ano (<code>E 184 .A1 S26 2026</code>). O modelo propõe a classe, o número e o Cutter de forma, porque dependem de ler de que trata a obra; o Cutter do autor e o ano calcula-os uma regra com a tabela da Library of Congress, a partir do autor e da data de publicação do registo. Numa biografia, o Cutter toma-se do biografado e não de quem a escreveu. Cada biblioteca fixa como escreve a sua etiqueta, por exemplo se o Cutter do autor leva ponto ou se leva a seguir a inicial do título, e o Collect segue essa forma em todo o lote.</p>
 <h2>UNIMARC: a alternativa de algumas regiões</h2>
 <p><strong>UNIMARC</strong> é um formato de registo bibliográfico com a mesma vocação que o
 MARC21 (descrever o recurso com campos e subcampos) mas com um esquema de
@@ -64,6 +66,7 @@ pasta) está em <a href="/pt/blog/del-registro-al-catalogo/">Integrar a cataloga
 escolha fixa-a a norma de catalogação e o sistema onde vive o catálogo; o
 Collect ajusta-se a ela. Também não garante que a pontuação RDA cubra cada
 caso-limite da norma: os casos particulares que as regras não contemplem ficam para a revisão de quem cataloga.</p>
+<p>Na literatura, a classe da Library of Congress já atribui um Cutter ao autor dentro do número, e o Cutter que vem depois identifica a obra. O Collect calcula também aí o Cutter do autor, pelo que quem cataloga o substitui pelo da obra até se acordar com a biblioteca a forma desse Cutter.</p>
 <p>O modelo completa o registo com o que a fonte não trazia quando o pode
 sustentar, e deixa marcado o que inferiu: um dado inferido não se apresenta
 como verificado, e o que não se pode sustentar não se preenche para cumprir o

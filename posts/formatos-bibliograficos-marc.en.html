@@ -22,6 +22,8 @@ once in a well-formed record) and the content, media and carrier type fields.
 That punctuation is not decided by the model: it is applied by rules, after the model proposes the content. A fixed rule is
 better kept by a rule, not by asking a model that can get it right almost
 always but not always.</p>
+<h2>The LC call number, as written on the spine</h2>
+<p>When the library classifies with the Library of Congress system, the MARC21 record carries the call number in field 050, and Collect can deliver it as it is written on the spine label: the class separated from the number, the form Cutter with its period, the author Cutter and the year (<code>E 184 .A1 S26 2026</code>). The model proposes the class, the number and the form Cutter, because they depend on reading what the work is about; the author Cutter and the year are computed by a rule using the Library of Congress Cutter table, from the author and the publication date in the record. In a biography, the Cutter is taken from the biographee and not from the person who wrote it. Each library sets how it writes its label, for example whether the author Cutter takes a period or whether a title letter is added to it, and Collect follows that form across the whole batch.</p>
 <h2>UNIMARC: the alternative in some regions</h2>
 <p><strong>UNIMARC</strong> is a bibliographic record format with the same purpose as MARC21
 (describing the resource with fields and subfields) but with its own field
@@ -66,6 +68,7 @@ UNIMARC. That choice is fixed by the cataloging standard and the system where
 the catalog lives; Collect adjusts to it. It also does not guarantee that RDA
 punctuation covers every edge case of the standard: the special cases the rules do not cover are left for the cataloger to
 review.</p>
+<p>In literature, the Library of Congress class already assigns an author Cutter within the number, and the Cutter that follows identifies the work. Collect computes the author Cutter in that class too, so the cataloger replaces it with the work Cutter until the form of that Cutter has been agreed with the library.</p>
 <p>The model completes the record with what the source did not include when it can
 support it, and marks what it inferred: an inferred value is not presented as
 verified, and what cannot be supported is not filled in to satisfy the format.</p>

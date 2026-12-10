@@ -20,6 +20,8 @@ los subcampos (los espacios, guiones, puntos y barras que un catalogador
 reconoce de inmediato en un registro bien formado) y los campos de tipo de
 contenido, de medio y de soporte. Esa puntuación no la decide el modelo: la aplican reglas, después de que el modelo propone el contenido. Una regla fija se cumple mejor con una regla, no
 pidiéndosela a un modelo que puede acertarla casi siempre pero no siempre.</p>
+<h2>La signatura LC, como se escribe en el lomo</h2>
+<p>Cuando la biblioteca clasifica con el sistema de la Library of Congress, el registro MARC21 lleva la signatura en el 050, y Collect puede entregarla como se escribe en la etiqueta del lomo: la clase separada del número, el Cutter de forma con su punto, el Cutter del autor y el año (<code>E 184 .A1 S26 2026</code>). El modelo propone la clase, el número y el Cutter de forma, porque dependen de leer de qué trata la obra; el Cutter del autor y el año los calcula una regla con la tabla de la Library of Congress, a partir del autor y la fecha de publicación del registro. En una biografía, el Cutter se toma del biografiado y no de quien la escribió. Cada biblioteca fija cómo escribe su etiqueta, por ejemplo si el Cutter del autor lleva punto o si se le añade la inicial del título, y Collect sigue esa forma en todo el lote.</p>
 <h2>UNIMARC: la alternativa de algunas regiones</h2>
 <p><strong>UNIMARC</strong> es un formato de registro bibliográfico con la misma vocación que
 MARC21 (describir el recurso con campos y subcampos) pero con un esquema de
@@ -62,6 +64,7 @@ está en <a href="/blog/del-registro-al-catalogo/">Integrar la catalogación con
 elección la fija la norma de catalogación y el sistema donde vive el catálogo;
 Collect se ajusta a ella. Tampoco garantiza que la puntuación RDA cubra cada
 caso de borde de la norma: los casos particulares que las reglas no contemplen quedan para la revisión de quien cataloga.</p>
+<p>En literatura, la clase de la Library of Congress ya asigna un Cutter al autor dentro del número, y el Cutter que viene después identifica la obra. Collect calcula también ahí el Cutter del autor, así que quien cataloga lo sustituye por el de la obra hasta que se acuerde con la biblioteca la forma de ese Cutter.</p>
 <p>El modelo completa el registro con lo que la fuente no traía cuando puede
 sostenerlo, y deja marcado lo inferido: un dato inferido no se presenta como
 verificado, y lo que no se puede sostener no se rellena para cumplir el formato.</p>
